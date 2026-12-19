@@ -6,6 +6,7 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import VideoSection from './components/VideoSection';
 import Education from './components/Education';
+import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import ResumeModal from './components/ResumeModal';
 
@@ -20,6 +21,7 @@ function App() {
       <Projects />
       <VideoSection />
       <Education />
+      <Certifications />
       <Contact />
 
       <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />

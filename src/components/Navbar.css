@@ -42,7 +42,8 @@
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 1.5rem;
+  align-items: center;
 }
 
 .nav-links a,
@@ -141,7 +142,7 @@
   background-color: var(--text-primary);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .hamburger {
     display: block;
   }
