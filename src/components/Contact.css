@@ -7,6 +7,7 @@
 .contact-container {
   width: 100%;
   max-width: 600px;
+  box-sizing: border-box;
   background: var(--card-bg);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
@@ -40,6 +41,7 @@
 .form-group input,
 .form-group textarea {
   width: 100%;
+  box-sizing: border-box;
   padding: 12px 15px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--card-border);
@@ -48,6 +50,15 @@
   color: var(--text-primary);
   font-family: inherit;
   transition: var(--transition);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 120px;
+  max-height: 320px;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .form-group input::placeholder,
