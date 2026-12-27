@@ -14,7 +14,7 @@ const Education = () => {
               <div className="timeline-dot"></div>
               <h4>B.E. Computer Science and Engineering</h4>
               <h5>Kongu Engineering College, Perundurai</h5>
-              <p className="timeline-date">2024 - 2028 | CGPA: 8.78 / 10</p>
+              <p className="timeline-date">2024 - 2028 | CGPA: 8.7 / 10</p>
             </div>
             
             <div className="timeline-item glass-panel">
