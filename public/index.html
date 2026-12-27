@@ -19,7 +19,13 @@
 
   <link
     rel="apple-touch-icon"
-    href="%PUBLIC_URL%/favicon.jpg"
+    href="%PUBLIC_URL%/profile.jpg"
+  />
+
+  <!-- Preferred Thumbnail for Search Engines -->
+  <link
+    rel="image_src"
+    href="https://jayasuryak.vercel.app/profile.jpg"
   />
 
   <!-- Responsive Design -->
@@ -40,40 +46,90 @@
   />
 
   <meta name="author" content="Jayasurya K" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="thumbnail" content="https://jayasuryak.vercel.app/profile.jpg" />
 
   <link
     rel="canonical"
     href="https://jayasuryak.vercel.app/"
   />
 
-  <!-- Open Graph: Facebook, LinkedIn, WhatsApp -->
-  <meta property="og:type" content="website" />
+  <!-- Open Graph: Facebook, LinkedIn, WhatsApp, Search Previews -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Jayasurya K | Portfolio" />
   <meta property="og:title" content="Jayasurya K | AI & Full Stack Developer" />
   <meta
     property="og:description"
-    content="Explore the projects, skills and achievements of Jayasurya K."
+    content="Explore the projects, skills, achievements and certifications of Jayasurya K."
   />
   <meta property="og:url" content="https://jayasuryak.vercel.app/" />
-
   <meta
     property="og:image"
-    content="https://jayasuryak.vercel.app/static/media/profile.f492c888baf7ff0eca58.jpg"
+    content="https://jayasuryak.vercel.app/profile.jpg"
   />
-
+  <meta
+    property="og:image:secure_url"
+    content="https://jayasuryak.vercel.app/profile.jpg"
+  />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="800" />
   <meta property="og:image:alt" content="Jayasurya K profile photo" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jayasurya K | Portfolio" />
+  <meta name="twitter:title" content="Jayasurya K | AI & Full Stack Developer" />
   <meta
     name="twitter:description"
-    content="AI & Full Stack Developer Portfolio"
+    content="Official portfolio of Jayasurya K — AI & Full Stack Developer."
   />
   <meta
     name="twitter:image"
-    content="https://jayasuryak.vercel.app/static/media/profile.f492c888baf7ff0eca58.jpg"
+    content="https://jayasuryak.vercel.app/profile.jpg"
   />
+
+  <!-- Structured Data (JSON-LD) for Google & Bing Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://jayasuryak.vercel.app/#person",
+          "name": "Jayasurya K",
+          "url": "https://jayasuryak.vercel.app/",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://jayasuryak.vercel.app/profile.jpg",
+            "width": 800,
+            "height": 800
+          },
+          "jobTitle": "Aspiring AI & Full Stack Developer",
+          "sameAs": [
+            "https://github.com/JAYASURYA-KK",
+            "https://www.linkedin.com/in/jayasurya272007/",
+            "https://leetcode.com/u/jaya_surya_2007",
+            "https://www.youtube.com/@JAYASURYA-KK"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://jayasuryak.vercel.app/#webpage",
+          "url": "https://jayasuryak.vercel.app/",
+          "name": "Jayasurya K | AI & Full Stack Developer",
+          "mainEntity": {
+            "@id": "https://jayasuryak.vercel.app/#person"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://jayasuryak.vercel.app/profile.jpg",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    }
+  </script>
 
   <!-- Manifest -->
   <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />

@@ -20,14 +20,6 @@ const Projects = () => {
       image: "/screenshots/EdgePredict AI.png"
     },
     {
-      title: "Sentinel AI",
-      tech: ["Flutter", "React", "AI"],
-      desc: "A privacy-first, offline Endpoint Detection & Response (EDR) system. Features a local AI-powered Flutter desktop app for real-time threat neutralization and a modern React landing page.",
-      link: "https://sentinel-ai-lemon-five.vercel.app/",
-      github: "https://github.com/JAYASURYA-KK/sentinel_ai",
-      image: "/screenshots/sentinel_ai.png"
-    },
-    {
       title: "Decentralized Edge AI for Urban Mobility",
       tech: ["Browser-native Edge AI", "ONNX", "React"],
       desc: "DRACO 2.0 — Browser-native Edge AI for real-time urban traffic prediction. ML inference runs entirely in-browser via ONNX without a backend. Features a React dashboard with 13 modules, reporting, and offline support.",
@@ -38,7 +30,7 @@ const Projects = () => {
     {
       title: "Respiratory Sound Classification",
       tech: ["Machine Learning", "KNN", "SVM", "Python"],
-      desc: "Machine Learning–based classification of respiratory sounds using the ICBHI 2017 dataset. Achieved 99% accuracy with KNN & SVM utilizing MFCC feature extraction, optimized for edge deployment.",
+      desc: "Machine Learning–based classification of respiratory sounds using the ICBHI 2017 dataset with KNN & SVM utilizing MFCC feature extraction, optimized for edge deployment.",
       link: "https://respiratory-sound-classification.vercel.app",
       github: "https://github.com/JAYASURYA-KK/Respiratory_sound_classification",
       image: "/screenshots/Respiratory_Sound_Classification.png"
@@ -50,14 +42,6 @@ const Projects = () => {
       link: "",
       github: "https://github.com/JAYASURYA-KK/emotion-detect-extension",
       image: "/screenshots/Emotion_Detection_Extension.png"
-    },
-    {
-      title: "SandGuard AI",
-      tech: ["Python", "Machine Learning"],
-      desc: "Developed an AI-based system that analyzes satellite imagery to identify unauthorized mining activities. Assists environmental agencies by detecting suspicious land-use changes.",
-      link: "https://sandguard-ai-gkh6.vercel.app/",
-      github: "https://github.com/JAYASURYA-KK/sandguard-ai",
-      image: "/screenshots/SandGuard_AI.png"
     },
     {
       title: "Railway Reservation System",

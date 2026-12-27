@@ -25,24 +25,24 @@ const HeroSection = ({ onOpenResume }) => {
 
           <div className="social-links">
             <a href="mailto:jayasurya272007@gmail.com" className="social-icon" title="Email">
-              <img src="/icons/gmail-svgrepo-com.svg" alt="Gmail" />
+              <img src="/icons/gmail-svgrepo-com.svg" alt="Gmail" width="32" height="32" />
             </a>
             <a href="https://github.com/JAYASURYA-KK" target="_blank" rel="noreferrer" className="social-icon" title="GitHub">
-              <img src="/icons/github.svg" alt="GitHub" />
+              <img src="/icons/github.svg" alt="GitHub" width="32" height="32" />
             </a>
             <a href="https://www.linkedin.com/in/jayasurya272007/" target="_blank" rel="noreferrer" className="social-icon" title="LinkedIn">
-              <img src="/icons/linkedin.svg" alt="LinkedIn" />
+              <img src="/icons/linkedin.svg" alt="LinkedIn" width="32" height="32" />
             </a>
             <a href="https://leetcode.com/u/jaya_surya_2007" target="_blank" rel="noreferrer" className="social-icon" title="LeetCode">
-              <img src="/icons/leetcode.svg" alt="LeetCode" />
+              <img src="/icons/leetcode.svg" alt="LeetCode" width="32" height="32" />
             </a>
             <a href="https://www.youtube.com/@JAYASURYA-KK" target="_blank" rel="noreferrer" className="social-icon" title="YouTube">
-              <img src="/icons/youtube.svg" alt="YouTube" />
+              <img src="/icons/youtube.svg" alt="YouTube" width="32" height="32" />
             </a>
           </div>
         </div>
         <div className="hero-image-container">
-          <img src={profileImage} alt="Jayasurya K" className="profile-img" />
+          <img src={profileImage} alt="Jayasurya K" className="profile-img" width="350" height="350" />
         </div>
       </div>
     </section>

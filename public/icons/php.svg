@@ -1,0 +1,5 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" fill="#4F5B93" rx="60"/>
+  <ellipse cx="128" cy="128" rx="96" ry="54" fill="#777BB4" stroke="#FFFFFF" stroke-width="6"/>
+  <text x="128" y="144" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="68" fill="#FFFFFF">php</text>
+</svg>
